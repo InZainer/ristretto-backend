@@ -1,0 +1,28 @@
+{
+  "name": "ristretto-backend",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx server/index.ts",
+    "build": "echo 'no build needed'",
+    "dev": "tsx server/index.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.6",
+    "drizzle-orm": "^0.39.3",
+    "drizzle-zod": "^0.7.0",
+    "express": "^5.0.1",
+    "zod": "^3.24.2",
+    "tsx": "^4.20.5",
+    "typescript": "5.6.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.20.5",
+    "typescript": "5.6.3"
+  }
+}
